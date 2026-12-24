@@ -18,7 +18,7 @@ Beautiful responsive ecommerce (fornt-end-master) website built with (`html` & `
 <div align="center">
 <p align="center"> Version: 1.0<br> publish Date ->(25/12/2022)</p>
   
-# Devolpers
+# Developers
 
 <p align="center"> Made with ❤ by: <br>{<a href="https://www.linkedin.com/in/ali-nour-3309581b9/">Ali Nour</a> -<a href="https://www.linkedin.com/in/omar-zahrah-0021941a8/">Omar Zahra</a> -<a href="https://www.linkedin.com/in/saramohamedean/">Sara Mohamed</a> -<a href="https://www.linkedin.com/in/sama-ayman-830926233/">Sama Ayman</a> -<a href="https://www.linkedin.com/in/mazen-mohamed-9a0b88240">Mazen Mohamed</a> -<a href="https://www.linkedin.com/in/noran-sherif-7282a2235/">Noran Sherif</a> -<a href="https://www.linkedin.com/in/nadaa-ayoub-a5954a246/">Nada Ayoub</a> -<a href="https://www.linkedin.com/in/fatma-afify-76b4a6214">Fatma Afify</a> -<a href="https://www.linkedin.com/in/karem-abdelfatah-b70515248/">Karem Abdelfatah</a> -<a href="https://www.linkedin.com/in/vero-wageh-2392a8226">Veronica Wageh</a> -<a href="https://www.linkedin.com/in/fady-undefined-74a6a825b">Fady Kamel</a>  }</p>
 </div>
